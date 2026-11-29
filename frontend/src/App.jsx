@@ -41,7 +41,7 @@ function App() {
       setReview(null);
 
       const response = await axios.post(
-        "http://localhost:5000/api/review",
+        `${import.meta.env.VITE_API_URL}/api/review`,
         {
           language,
           code
